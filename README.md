@@ -1,6 +1,27 @@
-# crostini 🥖
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo-light.svg" width="200" height="200" alt="A toasted crostini topped with tomato and basil">
+  </picture>
+</p>
 
-A smol Rust library that provides a minimal PID 1 init process for OCI containers.
+<h1 align="center">un morceau de Rust</h1>
+
+<p align="center">
+  A smol Rust library that provides a minimal PID 1 init process for OCI containers.
+</p>
+
+<p align="center">
+  <a href="https://docs.rs/crostini">Docs</a>
+  ·
+  <a href="https://ricochet.rs">Website</a>
+  ·
+  <a href="https://crates.io/crates/crostini">Crate</a>
+  ·
+  <a href="https://github.com/ricochet-rs/crostini/releases/latest">Releases</a>
+</p>
+
+---
 
 `crostini` is **not** a binary. Instead, it is intended to be compiled directly into a Rust container runtime unlike [`tini`](https://github.com/krallin/tini) or [`catatonit`](https://github.com/openSUSE/catatonit) which are used as executables.
 
@@ -11,7 +32,6 @@ Specifically, `crostini` is designed for use with [libcontainer](https://github.
 When a rootless container is run as PID 1 inside of the Linux PID namespace, signals such as `SIGTERM` are ignored if there is no explicit handler. This causes, for example, an R process to ignore a graceful shutdown request.
 
 `crostini` solves this by acting as the [`Executor`](https://docs.rs/libcontainer/latest/libcontainer/workload/trait.Executor.html) of the libcontainer process.
-
 
 ## Usage
 

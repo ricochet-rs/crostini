@@ -7,6 +7,7 @@ repository = "https://github.com/ricochet-rs/crostini"
 license = "MIT"
 keywords = ["container", "init", "oci", "pid1", "signal"]
 categories = ["os::unix-apis"]
+exclude = ["assets/"]
 
 [package.metadata.docs.rs]
 all-features = true
