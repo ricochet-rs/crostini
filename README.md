@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">un morceau de Rust</h1>
+<h1 align="center"><i>un morceau de Rust</i></h1>
 
 <p align="center">
   A smol Rust library that provides a minimal PID 1 init process for OCI containers.
