@@ -51,7 +51,7 @@ jobs:
           fetch-depth: 0
 
       - name: Generate release notes
-        uses: docker://docker.io/thegeeklab/git-sv:3.0.7
+        uses: docker://docker.io/thegeeklab/git-sv:3.0.8
         with:
           args: release-notes -t ${{ github.ref_name }} -o release-notes.md
 
