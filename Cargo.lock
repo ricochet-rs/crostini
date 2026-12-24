@@ -467,9 +467,9 @@ checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
 
 [[package]]
 name = "libcgroups"
-version = "0.8.0"
+version = "0.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cf93307f5fb59376ca0f5747d472809a9e3fc935a4d324f204bc5974ea236be4"
+checksum = "e04bef19debd7f10b9f76ae0a1e9659a1c7d18df7879e5e5eb17945d5e90bb61"
 dependencies = [
  "errno",
  "fixedbitset",
@@ -487,9 +487,9 @@ dependencies = [
 
 [[package]]
 name = "libcontainer"
-version = "0.8.0"
+version = "0.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f6e2167624fe0f0249239e48d85e037c1cc5c7a0d8bae9febb5e2a873bec3755"
+checksum = "60c368b378daa54cacc0c448bc1b5d0a205a11552adbb3ca42781bee87f5ce0c"
 dependencies = [
  "caps",
  "chrono",

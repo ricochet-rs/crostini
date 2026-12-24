@@ -13,7 +13,7 @@ exclude = ["assets/"]
 all-features = true
 
 [dependencies]
-libcontainer = { version = "=0.8.0", default-features = false, features = [
+libcontainer = { version = "=0.9.0", default-features = false, features = [
   "systemd",
   "v2"
 ], optional = true }
